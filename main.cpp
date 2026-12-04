@@ -36,16 +36,33 @@ void vector_reverse() {
     (void)rev;
 }
 
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
 extern "C" int misty_cove();
-extern "C" void placid_delta();
-extern "C" void noble_vale();
+extern "C" void bright_summit();
+extern "C" void subtle_thicket();
 
 int main() {
     greatest_divisor();
     count_spaces();
     max_of_two();
     vector_reverse();
-    placid_delta();
-    noble_vale();
+    char_frequency();
+    shift_left();
+    bright_summit();
+    subtle_thicket();
     return misty_cove();
 }
